@@ -7,5 +7,7 @@ test('the landing page links to every family subdomain', function () {
         ->assertSee('Sarwe family')
         ->assertSee('https://swapnil.sarwe.in', false)
         ->assertSee('https://nikita.sarwe.in', false)
-        ->assertSee('https://nishwa.sarwe.in', false);
+        ->assertSee('https://nishwa.sarwe.in', false)
+        ->assertSee('https://sani.sarwe.in', false)
+        ->assertSee('https://sanidhya.sarwe.in', false);
 });
